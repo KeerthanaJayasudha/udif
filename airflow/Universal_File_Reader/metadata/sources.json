@@ -1,0 +1,26 @@
+[
+    {
+        "source_name": "employee_data",
+        "source_type": "local",
+        "path": "C:/Users/Keerthana M/Downloads/employee",
+        "active": true,
+        "recursive": true
+    },
+
+    {
+        "source_name": "data pic1",
+        "source_type": "local",
+        "path": "C:/Users/Keerthana M/OneDrive/Desktop/png",
+        "active": true,
+        "recursive": true
+    },
+
+    {
+        "source_name": "temp_data",
+        "source_type": "local",
+        "path": "C:/Users/Keerthana M/OneDrive/Documents/temp_data",
+        "active": false,
+        "recursive": true
+    }
+]
+

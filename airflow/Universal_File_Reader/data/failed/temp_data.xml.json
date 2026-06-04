@@ -1,0 +1,326 @@
+{
+    "file": "temp/temp_data.xml",
+    "type": "xml",
+    "schema": {
+        "columns": [
+            {
+                "name": "name",
+                "type": "str",
+                "nulls": 0
+            },
+            {
+                "name": "age",
+                "type": "str",
+                "nulls": 0
+            },
+            {
+                "name": "city",
+                "type": "str",
+                "nulls": 0
+            }
+        ],
+        "row_count": 60
+    },
+    "data": [
+        {
+            "name": "Keerthana",
+            "age": "22",
+            "city": "Chennai"
+        },
+        {
+            "name": "Arjun",
+            "age": "25",
+            "city": "Bangalore"
+        },
+        {
+            "name": "Meena",
+            "age": "30",
+            "city": "Mumbai"
+        },
+        {
+            "name": "Ravi",
+            "age": "28",
+            "city": "Hyderabad"
+        },
+        {
+            "name": "Anjali",
+            "age": "24",
+            "city": "Pune"
+        },
+        {
+            "name": "Karthik",
+            "age": "27",
+            "city": "Delhi"
+        },
+        {
+            "name": "Sneha",
+            "age": "23",
+            "city": "Kolkata"
+        },
+        {
+            "name": "Vikram",
+            "age": "29",
+            "city": "Ahmedabad"
+        },
+        {
+            "name": "Divya",
+            "age": "26",
+            "city": "Jaipur"
+        },
+        {
+            "name": "Rahul",
+            "age": "31",
+            "city": "Lucknow"
+        },
+        {
+            "name": "Priya",
+            "age": "22",
+            "city": "Chennai"
+        },
+        {
+            "name": "Suresh",
+            "age": "35",
+            "city": "Bangalore"
+        },
+        {
+            "name": "Lakshmi",
+            "age": "28",
+            "city": "Mumbai"
+        },
+        {
+            "name": "Manoj",
+            "age": "33",
+            "city": "Hyderabad"
+        },
+        {
+            "name": "Asha",
+            "age": "21",
+            "city": "Pune"
+        },
+        {
+            "name": "Ramesh",
+            "age": "40",
+            "city": "Delhi"
+        },
+        {
+            "name": "Pooja",
+            "age": "27",
+            "city": "Kolkata"
+        },
+        {
+            "name": "Nikhil",
+            "age": "24",
+            "city": "Ahmedabad"
+        },
+        {
+            "name": "Kavya",
+            "age": "23",
+            "city": "Jaipur"
+        },
+        {
+            "name": "Deepak",
+            "age": "36",
+            "city": "Lucknow"
+        },
+        {
+            "name": "Harish",
+            "age": "29",
+            "city": "Chennai"
+        },
+        {
+            "name": "Neha",
+            "age": "26",
+            "city": "Bangalore"
+        },
+        {
+            "name": "Varun",
+            "age": "32",
+            "city": "Mumbai"
+        },
+        {
+            "name": "Shalini",
+            "age": "25",
+            "city": "Hyderabad"
+        },
+        {
+            "name": "Ajay",
+            "age": "30",
+            "city": "Pune"
+        },
+        {
+            "name": "Swathi",
+            "age": "22",
+            "city": "Delhi"
+        },
+        {
+            "name": "Tarun",
+            "age": "28",
+            "city": "Kolkata"
+        },
+        {
+            "name": "Bhavna",
+            "age": "31",
+            "city": "Ahmedabad"
+        },
+        {
+            "name": "Rohit",
+            "age": "27",
+            "city": "Jaipur"
+        },
+        {
+            "name": "Gopal",
+            "age": "34",
+            "city": "Lucknow"
+        },
+        {
+            "name": "Ishita",
+            "age": "24",
+            "city": "Chennai"
+        },
+        {
+            "name": "Yash",
+            "age": "29",
+            "city": "Bangalore"
+        },
+        {
+            "name": "Rekha",
+            "age": "33",
+            "city": "Mumbai"
+        },
+        {
+            "name": "Kiran",
+            "age": "26",
+            "city": "Hyderabad"
+        },
+        {
+            "name": "Madhavi",
+            "age": "35",
+            "city": "Pune"
+        },
+        {
+            "name": "Sameer",
+            "age": "28",
+            "city": "Delhi"
+        },
+        {
+            "name": "Anita",
+            "age": "23",
+            "city": "Kolkata"
+        },
+        {
+            "name": "Vivek",
+            "age": "37",
+            "city": "Ahmedabad"
+        },
+        {
+            "name": "Pallavi",
+            "age": "25",
+            "city": "Jaipur"
+        },
+        {
+            "name": "Naveen",
+            "age": "30",
+            "city": "Lucknow"
+        },
+        {
+            "name": "Chitra",
+            "age": "22",
+            "city": "Chennai"
+        },
+        {
+            "name": "Santosh",
+            "age": "31",
+            "city": "Bangalore"
+        },
+        {
+            "name": "Geetha",
+            "age": "27",
+            "city": "Mumbai"
+        },
+        {
+            "name": "Prakash",
+            "age": "34",
+            "city": "Hyderabad"
+        },
+        {
+            "name": "Ritu",
+            "age": "26",
+            "city": "Pune"
+        },
+        {
+            "name": "Ashok",
+            "age": "38",
+            "city": "Delhi"
+        },
+        {
+            "name": "Seema",
+            "age": "29",
+            "city": "Kolkata"
+        },
+        {
+            "name": "Mahesh",
+            "age": "33",
+            "city": "Ahmedabad"
+        },
+        {
+            "name": "Latha",
+            "age": "24",
+            "city": "Jaipur"
+        },
+        {
+            "name": "Vinod",
+            "age": "36",
+            "city": "Lucknow"
+        },
+        {
+            "name": "Radha",
+            "age": "23",
+            "city": "Chennai"
+        },
+        {
+            "name": "Sunil",
+            "age": "32",
+            "city": "Bangalore"
+        },
+        {
+            "name": "Komal",
+            "age": "28",
+            "city": "Mumbai"
+        },
+        {
+            "name": "Raghu",
+            "age": "35",
+            "city": "Hyderabad"
+        },
+        {
+            "name": "Jyoti",
+            "age": "27",
+            "city": "Pune"
+        },
+        {
+            "name": "Anil",
+            "age": "40",
+            "city": "Delhi"
+        },
+        {
+            "name": "Preeti",
+            "age": "25",
+            "city": "Kolkata"
+        },
+        {
+            "name": "Dinesh",
+            "age": "31",
+            "city": "Ahmedabad"
+        },
+        {
+            "name": "Megha",
+            "age": "22",
+            "city": "Jaipur"
+        },
+        {
+            "name": "Suraj",
+            "age": "34",
+            "city": "Lucknow"
+        }
+    ]
+}

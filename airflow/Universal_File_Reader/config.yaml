@@ -1,0 +1,60 @@
+input:
+  source: s3 # local | s3 | sftp 
+
+  # local:
+  #   dir: C:\Users\Keerthana M\OneDrive\Desktop\Universal_File_Reader\data\raw   #Change here for input directory
+  # # local:
+  # auto_discovery_root: data/
+
+  s3:
+    bucket: universal-file-reader-keerthana 
+    prefix: raw/
+    region: ap-southeast-2
+
+  sftp:
+    host: test.rebex.net
+    port: 22
+    user: demo
+    pass: password
+    remote_dir: /pub/example/
+
+output:
+  target: local # local | s3   
+
+  # local:
+  #   dir: C:\Users\Keerthana M\OneDrive\Desktop\Universal_File_Reader\data\processed   #Change here for output directory
+  local:
+    dir: data/processed
+
+  s3:
+    bucket: universal-file-reader-keerthana
+    prefix: processed/
+    region: ap-southeast-2
+
+temp_dir: temp/
+
+processing:
+  supported_types: [csv, txt, xml, pdf, png, docx]
+
+  filter:
+    type: all    # all | single | extension
+    value: ""      # e.g. sample.csv OR csv
+
+  parallel:
+    enabled: true
+    workers: 2   # 2 files processed simultaneously from different folders
+
+parsers:
+  csv: parsers.csv_parser.parse_csv
+  txt: parsers.txt_parser.parse_txt
+  xml: parsers.xml_parser.parse_xml
+  pdf: parsers.pdf_parser.parse_pdf
+  png: parsers.png_parser.parse_png
+  docx: parsers.docx_parser.parse_docx
+
+logging:
+  level: INFO
+
+error_handling:
+  move_failed: true
+

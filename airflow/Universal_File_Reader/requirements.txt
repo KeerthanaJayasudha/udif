@@ -1,0 +1,7 @@
+pandas
+boto3
+lxml
+paramiko
+PyPDF2
+easyocr
+python-docx
